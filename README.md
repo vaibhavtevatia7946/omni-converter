@@ -28,7 +28,7 @@ Convert documents, generate passport photo sheets, clean signatures, compress im
 ### 1. 📸 Passport Photo & Signature Studio
 * **Single Passport Photo:** Standard Indian (3.5cm × 4.5cm), US Visa / DS-160 (2×2 inch / 600×600 px), and PAN Card dimensions.
 * **Exact KB Control:** Guarantees final photo size is strictly under official limits (e.g. `20 KB`, `50 KB`, `100 KB`).
-* **Printable Studio Sheet:** Arranges photos automatically onto standard **4×6 inch photo paper** (6 or 8 photos) or **A4 sheets** (12, 16, 24 photos) with dashed cutting guidelines.
+* **Printable Studio Sheets:** Arranges photos automatically onto standard **4×6 inch photo paper** (6 or 8 photos) or **A4 sheets** (12, 16, 24 photos) with dashed cutting guidelines.
 * **Direct Print Button:** Prints crisp sheets directly to any attached printer with dedicated `@media print` layout.
 * **Signature Cleaner:** Turns discolored/shadowed paper to pure white and enhances ink contrast for government portal approval (10–20KB).
 
